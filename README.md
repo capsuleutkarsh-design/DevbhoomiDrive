@@ -2,7 +2,7 @@
 
 # Devbhoomi Drive
 
-A hill bus game for Android, set in Uttarakhand. Drive a local bus on 12.4 km of mountain road from Rishikesh to Devprayag: pick people up, sound the horn at blind bends, keep the brakes cool and get round the landslides.
+A hill driving game for Android, set in Uttarakhand. Take a local bus, a taxi or a tempo traveller up two mountain roads: Rishikesh to Devprayag (12.4 km) and Dehradun to Mussoorie (6.1 km). Pick people up, keep the brakes cool and get round the landslides.
 
 ## Download
 
@@ -17,7 +17,7 @@ Needs Android 8 or newer on a 64-bit phone with about 4 GB of memory. This is an
 
 ## The map
 
-The game has a 3D map of the whole state. The orange road is open now. Everything else will be released in updates.
+The game has a 3D map of the whole state. The two orange roads are open now. Everything else will be released in updates.
 
 ![The full map](screenshots/map.jpg)
 
@@ -37,4 +37,4 @@ Terrain produced using Copernicus WorldDEM-30 and WorldDEM-90 © DLR e.V. 2010-2
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The simplified road lines on the map screen are in [`map_data/uttarakhand_roads.json`](map_data/uttarakhand_roads.json) under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 
-Surface pictures and sky: [Poly Haven](https://polyhaven.com), CC0. Typeface: [Barlow](https://github.com/google/fonts/tree/main/ofl/barlow), SIL Open Font License 1.1. Made with Unity.
+People made from [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), © 2020 Microsoft, MIT License. Vehicle sounds generated with Magnific. Surface pictures and sky: [Poly Haven](https://polyhaven.com), CC0. Typeface: [Barlow](https://github.com/google/fonts/tree/main/ofl/barlow), SIL Open Font License 1.1. Made with Unity.
